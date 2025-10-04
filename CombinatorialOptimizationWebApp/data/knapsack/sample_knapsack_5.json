@@ -1,0 +1,8 @@
+{
+  "items": ["Item_0", "Item_1", "Item_2", "Item_3", "Item_4"],
+  "values": [60, 100, 120, 40, 80],
+  "weights": [10, 20, 30, 15, 25],
+  "capacity": 50,
+  "name": "Sample Knapsack (5 items)",
+  "optimal_value": 220
+}
